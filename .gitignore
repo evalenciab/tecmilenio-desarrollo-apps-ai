@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+logs/
+.DS_Store
+.streamlit/secrets.toml
+data/raw_imagenes/
+modelos/*.keras
+documento/plantilla.docx
+documento/revision.pdf

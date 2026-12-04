@@ -1,0 +1,39 @@
+Dataset: 896 mensajes, 13 intenciones, 442 plantillas
+Entrenamiento: 675 · Prueba: 221 (division por plantilla, sin solapamiento)
+Vocabulario TF-IDF (1-2 gramas): 950 terminos
+
+TF-IDF + SVM lineal, preprocesamiento completo
+
+                      precision    recall  f1-score   support
+
+     analizar_imagen      0.867     1.000     0.929        13
+               ayuda      0.667     0.750     0.706         8
+comparar_proveedores      1.000     0.857     0.923        42
+   consultar_metrico      0.818     0.857     0.837        21
+ consultar_proveedor      0.429     0.714     0.536        21
+     consultar_spend      1.000     0.867     0.929        15
+           despedida      1.000     0.600     0.750         5
+    explicar_metrico      0.619     1.000     0.765        13
+  listar_alto_riesgo      1.000     0.750     0.857        12
+   ranking_desempeno      1.000     0.545     0.706        11
+   recomendar_accion      1.000     0.500     0.667        24
+      resumen_unidad      0.742     0.920     0.821        25
+              saludo      0.889     0.727     0.800        11
+
+            accuracy                          0.792       221
+           macro avg      0.848     0.776     0.787       221
+        weighted avg      0.851     0.792     0.798       221
+
+
+Comparacion:
+vectorizacion      modelo              preprocesamiento  accuracy  precision_macro  recall_macro  f1_macro  cv5_f1_media  cv5_f1_desv
+          BOW Naive Bayes completo (norm+tok+stop+stem)     0.778            0.843         0.726     0.759         0.713        0.021
+          BOW  SVM lineal completo (norm+tok+stop+stem)     0.805            0.816         0.803     0.792         0.774        0.052
+       TF-IDF Naive Bayes completo (norm+tok+stop+stem)     0.710            0.826         0.649     0.678         0.634        0.055
+       TF-IDF  SVM lineal completo (norm+tok+stop+stem)     0.792            0.848         0.776     0.787         0.750        0.018
+       TF-IDF  SVM lineal       sin stopwords removidas     0.814            0.823         0.784     0.789         0.797        0.028
+       TF-IDF  SVM lineal                  sin stemming     0.765            0.821         0.752     0.761         0.722        0.039
+       TF-IDF  SVM lineal            solo normalizacion     0.810            0.823         0.776     0.784         0.760        0.020
+       TF-IDF Naive Bayes       sin stopwords removidas     0.688            0.728         0.603     0.628         0.667        0.035
+       TF-IDF Naive Bayes                  sin stemming     0.715            0.765         0.652     0.679         0.610        0.044
+       TF-IDF Naive Bayes            solo normalizacion     0.674            0.708         0.590     0.615         0.620        0.039

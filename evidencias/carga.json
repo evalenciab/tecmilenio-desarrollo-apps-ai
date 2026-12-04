@@ -1,0 +1,74 @@
+[
+  {
+    "ruta": "/chat",
+    "concurrencia": 1,
+    "peticiones": 100,
+    "errores": 0,
+    "rps": 300.9,
+    "p50_ms": 3.3,
+    "p95_ms": 3.6
+  },
+  {
+    "ruta": "/chat",
+    "concurrencia": 5,
+    "peticiones": 100,
+    "errores": 0,
+    "rps": 219.1,
+    "p50_ms": 22.6,
+    "p95_ms": 26.1
+  },
+  {
+    "ruta": "/chat",
+    "concurrencia": 10,
+    "peticiones": 100,
+    "errores": 0,
+    "rps": 218.3,
+    "p50_ms": 45.7,
+    "p95_ms": 49.1
+  },
+  {
+    "ruta": "/chat",
+    "concurrencia": 20,
+    "peticiones": 100,
+    "errores": 0,
+    "rps": 205.9,
+    "p50_ms": 92.9,
+    "p95_ms": 116.6
+  },
+  {
+    "ruta": "/predict-image",
+    "concurrencia": 1,
+    "peticiones": 100,
+    "errores": 0,
+    "rps": 66.9,
+    "p50_ms": 14.9,
+    "p95_ms": 15.1
+  },
+  {
+    "ruta": "/predict-image",
+    "concurrencia": 5,
+    "peticiones": 100,
+    "errores": 0,
+    "rps": 81.6,
+    "p50_ms": 60.4,
+    "p95_ms": 66.6
+  },
+  {
+    "ruta": "/predict-image",
+    "concurrencia": 10,
+    "peticiones": 100,
+    "errores": 0,
+    "rps": 71.5,
+    "p50_ms": 138.8,
+    "p95_ms": 149.6
+  },
+  {
+    "ruta": "/predict-image",
+    "concurrencia": 20,
+    "peticiones": 100,
+    "errores": 0,
+    "rps": 78.4,
+    "p50_ms": 242.4,
+    "p95_ms": 269.3
+  }
+]

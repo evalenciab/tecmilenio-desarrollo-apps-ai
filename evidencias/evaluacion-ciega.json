@@ -1,0 +1,213 @@
+{
+  "Reglas (Avance 1)": {
+    "aciertos": 25,
+    "total": 32,
+    "en_dominio": "22/28",
+    "fuera_dominio": "3/4",
+    "fallos": [
+      [
+        "qué hubo, asistente",
+        "saludo",
+        "fallback"
+      ],
+      [
+        "¿me explicas qué cosas puedo consultarte?",
+        "ayuda",
+        "fallback"
+      ],
+      [
+        "no sé por dónde empezar",
+        "ayuda",
+        "fallback"
+      ],
+      [
+        "eso sería todo por ahora",
+        "despedida",
+        "fallback"
+      ],
+      [
+        "¿qué procede con el proveedor 104823?",
+        "recomendar_accion",
+        "consultar_proveedor"
+      ],
+      [
+        "dime si debo auditar a 110455",
+        "recomendar_accion",
+        "fallback"
+      ],
+      [
+        "recomiéndame una película",
+        "fallback",
+        "recomendar_accion"
+      ]
+    ]
+  },
+  "ML (TF-IDF + SVM)": {
+    "aciertos": 26,
+    "total": 32,
+    "en_dominio": "23/28",
+    "fuera_dominio": "3/4",
+    "fallos": [
+      [
+        "qué hubo, asistente",
+        "saludo",
+        "fallback"
+      ],
+      [
+        "no sé por dónde empezar",
+        "ayuda",
+        "fallback"
+      ],
+      [
+        "eso sería todo por ahora",
+        "despedida",
+        "fallback"
+      ],
+      [
+        "quiero la ficha de Globex Metals",
+        "consultar_proveedor",
+        "resumen_unidad"
+      ],
+      [
+        "¿qué procede con el proveedor 104823?",
+        "recomendar_accion",
+        "consultar_proveedor"
+      ],
+      [
+        "¿cuánto cuesta el flete a Monterrey?",
+        "fallback",
+        "consultar_spend"
+      ]
+    ]
+  },
+  "Híbrido": {
+    "aciertos": 26,
+    "total": 32,
+    "en_dominio": "24/28",
+    "fuera_dominio": "2/4",
+    "fallos": [
+      [
+        "qué hubo, asistente",
+        "saludo",
+        "fallback"
+      ],
+      [
+        "no sé por dónde empezar",
+        "ayuda",
+        "fallback"
+      ],
+      [
+        "eso sería todo por ahora",
+        "despedida",
+        "fallback"
+      ],
+      [
+        "¿qué procede con el proveedor 104823?",
+        "recomendar_accion",
+        "consultar_proveedor"
+      ],
+      [
+        "¿cuánto cuesta el flete a Monterrey?",
+        "fallback",
+        "consultar_spend"
+      ],
+      [
+        "recomiéndame una película",
+        "fallback",
+        "recomendar_accion"
+      ]
+    ]
+  },
+  "_set_avance1": {
+    "Reglas (Avance 1)": {
+      "aciertos": 51,
+      "total": 54,
+      "grupos": {
+        "canonico": [
+          24,
+          24
+        ],
+        "coloquial": [
+          6,
+          6
+        ],
+        "seguimiento": [
+          3,
+          3
+        ],
+        "no_previsto": [
+          8,
+          8
+        ],
+        "sondeo": [
+          6,
+          9
+        ],
+        "fuera_de_dominio": [
+          4,
+          4
+        ]
+      }
+    },
+    "ML (TF-IDF + SVM)": {
+      "aciertos": 43,
+      "total": 54,
+      "grupos": {
+        "canonico": [
+          22,
+          24
+        ],
+        "coloquial": [
+          3,
+          6
+        ],
+        "seguimiento": [
+          2,
+          3
+        ],
+        "no_previsto": [
+          7,
+          8
+        ],
+        "sondeo": [
+          7,
+          9
+        ],
+        "fuera_de_dominio": [
+          2,
+          4
+        ]
+      }
+    },
+    "Híbrido": {
+      "aciertos": 49,
+      "total": 54,
+      "grupos": {
+        "canonico": [
+          24,
+          24
+        ],
+        "coloquial": [
+          5,
+          6
+        ],
+        "seguimiento": [
+          2,
+          3
+        ],
+        "no_previsto": [
+          8,
+          8
+        ],
+        "sondeo": [
+          7,
+          9
+        ],
+        "fuera_de_dominio": [
+          3,
+          4
+        ]
+      }
+    }
+  }
+}

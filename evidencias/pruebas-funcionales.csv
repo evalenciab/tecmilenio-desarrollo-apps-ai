@@ -1,0 +1,17 @@
+id,caso,http_esperado,http_obtenido,ms,resultado
+F01,Estado del servicio,200,200,3,OK
+F02,Saludo,200,200,39,OK
+F03,Consulta de proveedor,200,200,3,OK
+F04,Contexto conversacional,200,200,2,OK
+F05,Fuera de dominio,200,200,9,FALLA
+F06,Clasificación visual,200,200,17,OK
+F07,Caja dañada sin proveedor,200,200,17,OK
+F08,Caja dañada de proveedor en riesgo alto,200,200,16,OK
+F09,Confirmación humana,200,200,1,OK
+F10,Caja dudosa,200,200,16,OK
+F11,Caja íntegra,200,200,16,OK
+E01,Archivo que no es imagen,415,415,15,OK
+E02,Archivo de 6 MB,413,413,3,OK
+E03,Mensaje demasiado largo,400,400,1,OK
+E04,Cuerpo sin JSON,400,400,1,OK
+E05,Ruta inexistente,404,404,1,OK

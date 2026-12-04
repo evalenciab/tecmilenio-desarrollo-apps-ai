@@ -1,0 +1,138 @@
+{
+  "version": "1.0",
+  "nota_de_diseno": "Este archivo contiene la PROSA del dominio (que significa cada métrico, por que importa cada componente, que hacer si esta bajo). Los NÚMEROS -pesos, metas y umbrales- viven en src/rules.py para que exista una sola fuente de verdad. knowledge_base.py une ambos y valida que las claves de componentes coincidan.",
+  "metricos": {
+    "quality": {
+      "nombre": "Quality",
+      "nombre_es": "Calidad",
+      "descripcion": "Mide qué tan conforme a especificación es el material que entrega el proveedor y qué tan robusto es su sistema de calidad.",
+      "formula_descripcion": "promedio ponderado del PPM de defectos, las no conformidades abiertas y el score de auditoría",
+      "interpretacion": "Un quality bajo anticipa retrabajo, scrap y paros de línea. Suele ser el métrico que primero se deteriora cuando el proveedor cambia de proceso o de materia prima.",
+      "componentes": {
+        "quality_ppm_defectos": {
+          "descripcion": "Partes defectuosas por millón de piezas recibidas.",
+          "por_que_importa": "Es el indicador más directo de calidad de salida; un PPM alto se traduce en costo de no calidad inmediato."
+        },
+        "quality_nc_abiertas": {
+          "descripcion": "No conformidades formalmente levantadas que el proveedor aún no ha cerrado.",
+          "por_que_importa": "Mide capacidad de respuesta: no es lo mismo tener un problema que tenerlo sin resolver durante meses."
+        },
+        "quality_auditoria_score": {
+          "descripcion": "Resultado de la última auditoría de sistema de calidad en sitio.",
+          "por_que_importa": "Anticipa problemas futuros; evalúa el proceso, no solo el resultado."
+        }
+      },
+      "acciones_si_bajo": [
+        "Solicitar análisis de causa raíz (8D o 5 por que) con fecha compromiso.",
+        "Activar inspección de entrada reforzada mientras el PPM no baje de la meta.",
+        "Programar auditoría de seguimiento en sitio si el score de auditoría es el componente más débil."
+      ]
+    },
+    "delivery": {
+      "nombre": "Delivery",
+      "nombre_es": "Entrega",
+      "descripcion": "Mide la confiabilidad del proveedor para entregar la cantidad correcta en la fecha comprometida.",
+      "formula_descripcion": "promedio ponderado del on-time delivery, el lead time y las órdenes en backorder",
+      "interpretacion": "Un delivery bajo se traduce en faltantes de producción y en inventario de seguridad adicional, es decir, en capital de trabajo inmovilizado.",
+      "componentes": {
+        "delivery_otd_pct": {
+          "descripcion": "Porcentaje de órdenes entregadas en la fecha comprometida.",
+          "por_que_importa": "Es el compromiso explicito del proveedor; mide cumplimiento puro."
+        },
+        "delivery_lead_time_dias": {
+          "descripcion": "Días promedio entre la colocación de la orden y la recepcion del material.",
+          "por_que_importa": "Un lead time largo reduce la flexibilidad ante cambios de demanda, incluso si el proveedor cumple fechas."
+        },
+        "delivery_backorders": {
+          "descripcion": "Órdenes vencidas pendientes de surtir.",
+          "por_que_importa": "Es el faltante acumulado; indica si el incumplimiento es puntual o estructural."
+        }
+      },
+      "acciones_si_bajo": [
+        "Revisar el plan de capacidad del proveedor contra el forecast colocado.",
+        "Negociar reducción de lead time o inventario en consignación.",
+        "Escalar los backorders vencidos con fecha compromiso por orden."
+      ]
+    },
+    "financial": {
+      "nombre": "Financial",
+      "nombre_es": "Financiero",
+      "descripcion": "Mide la solidez financiera del proveedor y su probabilidad de seguir operando y surtiendo en el mediano plazo.",
+      "formula_descripcion": "promedio ponderado del ratio de liquidez, los días de pago a su propia cadena y el score crediticio",
+      "interpretacion": "Es el métrico más fácil de ignorar y el más costoso cuando falla: un proveedor puede entregar bien hasta el día en que deja de operar. Por eso dispara riesgo alto por si solo.",
+      "componentes": {
+        "financial_ratio_liquidez": {
+          "descripcion": "Activo circulante entre pasivo circulante.",
+          "por_que_importa": "Indica si el proveedor puede cubrir sus obligaciones de corto plazo sin financiamiento adicional."
+        },
+        "financial_dias_pago": {
+          "descripcion": "Días promedio que el proveedor tarda en pagar a sus propios proveedores.",
+          "por_que_importa": "Un estiramiento del pago es señal temprana de estrés de flujo de efectivo, antes de que aparezca en los estados financieros."
+        },
+        "financial_score_crediticio": {
+          "descripcion": "Calificación crediticia externa en escala 300 a 850.",
+          "por_que_importa": "Aporta una visión independiente de la que reporta el propio proveedor."
+        }
+      },
+      "acciones_si_bajo": [
+        "Solicitar estados financieros actualizados y carta de solvencia.",
+        "Evaluar segunda fuente antes de que el riesgo se materialice.",
+        "Revisar la exposición por anticipos y herramentales en poder del proveedor."
+      ]
+    },
+    "overall": {
+      "nombre": "Overall performance",
+      "nombre_es": "Desempeño general",
+      "descripcion": "Índice único que resume quality, delivery y financial en una sola calificación de 0 a 100.",
+      "formula_descripcion": "promedio ponderado de quality, delivery y financial",
+      "interpretacion": "Sirve para ordenar y comparar proveedores, pero no debe usarse solo: un overall aceptable puede esconder un métrico crítico. Por eso el risk_flag revisa también los métricos individuales.",
+      "componentes": {
+        "quality_score": {
+          "descripcion": "Score de calidad del proveedor.",
+          "por_que_importa": "Es el componente de mayor peso porque el defecto se transfiere directo al producto final."
+        },
+        "delivery_score": {
+          "descripcion": "Score de entrega del proveedor.",
+          "por_que_importa": "Determina la continuidad de producción."
+        },
+        "financial_score": {
+          "descripcion": "Score financiero del proveedor.",
+          "por_que_importa": "Pesa menos en el índice, pero dispara riesgo alto por si solo por su impacto de continuidad."
+        }
+      },
+      "acciones_si_bajo": [
+        "Identificar cual de los tres métricos arrastra el índice antes de definir la acción.",
+        "Cruzar con el spend para decidir si amerita escalamiento o monitoreo."
+      ]
+    },
+    "spend": {
+      "nombre": "Spend",
+      "nombre_es": "Gasto anual",
+      "descripcion": "Monto anual de compra colocado con el proveedor, en dólares.",
+      "formula_descripcion": "suma del valor de las órdenes colocadas en los últimos doce meses",
+      "interpretacion": "El spend no mide desempeño: mide exposición. Es la variable que convierte un riesgo en una prioridad, porque determina cuanto duele si el proveedor falla.",
+      "componentes": {},
+      "acciones_si_bajo": []
+    }
+  },
+  "risk_flag": {
+    "descripcion": "Semaforo de riesgo del proveedor, derivado de sus cuatro scores. Un solo métrico crítico basta para marcar riesgo alto.",
+    "niveles": {
+      "Alto": "Requiere acción; el proveedor tiene al menos un métrico en zona crítica o un desempeño general bajo.",
+      "Medio": "Requiere seguimiento; desempeño aceptable pero sin margen.",
+      "Bajo": "Dentro de parámetros; monitoreo rutinario."
+    },
+    "nota_umbrales": "Los umbrales exactos están en src/rules.py (UMBRALES_RIESGO_ALTO y UMBRAL_RIESGO_BAJO) y se reportan al usuario junto con la respuesta."
+  },
+  "glosario": {
+    "PPM": "Partes por millón. Piezas defectuosas por cada millón recibidas.",
+    "NC": "No conformidad. Desviación documentada respecto a la especificación o al sistema de calidad.",
+    "OTD": "On-time delivery. Porcentaje de entregas en la fecha comprometida.",
+    "Backorder": "Orden vencida que el proveedor aún no ha surtido.",
+    "Lead time": "Días entre la colocación de la orden y la recepcion del material.",
+    "Spend": "Gasto anual de compra colocado con el proveedor.",
+    "Unit": "Unidad de negocio que consume al proveedor. Cada proveedor pertenece a una unidad en este dataset.",
+    "Risk flag": "Semaforo de riesgo Alto / Medio / Bajo derivado de los scores.",
+    "Prioridad": "Nivel de urgencia de la acción, resultado de cruzar risk_flag con spend."
+  }
+}

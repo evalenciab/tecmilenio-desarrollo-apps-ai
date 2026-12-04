@@ -1,0 +1,7 @@
+-r requirements.txt
+# Solo para entrenar, convertir y generar evidencias
+tensorflow==2.21.0
+matplotlib
+huggingface_hub
+python-docx
+playwright

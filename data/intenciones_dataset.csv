@@ -1,0 +1,897 @@
+texto,intencion,plantilla_id
+hola,saludo,saludo:00
+buenos días,saludo,saludo:01
+buenas tardes,saludo,saludo:02
+buenas noches,saludo,saludo:03
+qué tal,saludo,saludo:04
+"hola, ¿cómo estás?",saludo,saludo:05
+hey,saludo,saludo:06
+"buen día, ¿me puedes ayudar?",saludo,saludo:07
+saludos,saludo,saludo:08
+hola asistente,saludo,saludo:09
+qué onda,saludo,saludo:10
+hola buenas,saludo,saludo:11
+muy buenos días,saludo,saludo:12
+hello,saludo,saludo:13
+hi there,saludo,saludo:14
+"buenas, ¿estás disponible?",saludo,saludo:15
+"hola, necesito apoyo",saludo,saludo:16
+ey hola,saludo,saludo:17
+qué gusto saludarte,saludo,saludo:18
+hola de nuevo,saludo,saludo:19
+"hola, buen día equipo",saludo,saludo:20
+qué hubo,saludo,saludo:21
+"buenas, ¿alguien por ahí?",saludo,saludo:22
+"hola, soy analista de compras",saludo,saludo:23
+saludos cordiales,saludo,saludo:24
+"hi, buenos días",saludo,saludo:25
+"epa, hola",saludo,saludo:26
+hola hola,saludo,saludo:27
+"buenas tardes, ¿me atiendes?",saludo,saludo:28
+buen inicio de semana,saludo,saludo:29
+"hola, empecemos",saludo,saludo:30
+"qué tal, asistente",saludo,saludo:31
+"un gusto, hola",saludo,saludo:32
+ola,saludo,saludo:33
+ayuda,ayuda,ayuda:00
+¿qué puedes hacer?,ayuda,ayuda:01
+opciones,ayuda,ayuda:02
+¿cómo funcionas?,ayuda,ayuda:03
+menú,ayuda,ayuda:04
+¿qué sabes hacer?,ayuda,ayuda:05
+no sé qué preguntarte,ayuda,ayuda:06
+¿qué te puedo preguntar?,ayuda,ayuda:07
+muéstrame tus funciones,ayuda,ayuda:08
+help,ayuda,ayuda:09
+¿en qué me puedes apoyar?,ayuda,ayuda:10
+dime qué comandos entiendes,ayuda,ayuda:11
+¿cómo se usa este asistente?,ayuda,ayuda:12
+necesito ayuda para empezar,ayuda,ayuda:13
+¿qué consultas acepta el bot?,ayuda,ayuda:14
+explícame cómo usarte,ayuda,ayuda:15
+¿para qué sirves?,ayuda,ayuda:16
+lista de capacidades,ayuda,ayuda:17
+qué tipo de preguntas respondes,ayuda,ayuda:18
+no entiendo cómo usar esto,ayuda,ayuda:19
+¿qué cosas sabes responder?,ayuda,ayuda:20
+dame ejemplos de preguntas,ayuda,ayuda:21
+necesito una guía de uso,ayuda,ayuda:22
+¿qué información puedo pedirte?,ayuda,ayuda:23
+muestra el menú de opciones,ayuda,ayuda:24
+¿cuáles son tus comandos?,ayuda,ayuda:25
+no sé cómo preguntarte,ayuda,ayuda:26
+instrucciones por favor,ayuda,ayuda:27
+¿cómo empiezo?,ayuda,ayuda:28
+qué funciones tienes,ayuda,ayuda:29
+¿con qué me puedes ayudar hoy?,ayuda,ayuda:30
+tutorial rápido,ayuda,ayuda:31
+qué se puede consultar aquí,ayuda,ayuda:32
+how do I use you,ayuda,ayuda:33
+gracias,despedida,despedida:00
+adiós,despedida,despedida:01
+hasta luego,despedida,despedida:02
+bye,despedida,despedida:03
+nos vemos,despedida,despedida:04
+eso es todo,despedida,despedida:05
+muchas gracias por la ayuda,despedida,despedida:06
+"ya terminé, gracias",despedida,despedida:07
+chao,despedida,despedida:08
+hasta pronto,despedida,despedida:09
+"listo, es todo por hoy",despedida,despedida:10
+te agradezco,despedida,despedida:11
+goodbye,despedida,despedida:12
+con eso es suficiente,despedida,despedida:13
+me despido,despedida,despedida:14
+"gracias, excelente día",despedida,despedida:15
+"perfecto, gracias",despedida,despedida:16
+nada más por ahora,despedida,despedida:17
+cierro la sesión,despedida,despedida:18
+cuídate,despedida,despedida:19
+"muchas gracias, fue útil",despedida,despedida:20
+"ok gracias, ya no necesito más",despedida,despedida:21
+hasta mañana,despedida,despedida:22
+"me retiro, gracias",despedida,despedida:23
+termino por hoy,despedida,despedida:24
+gracias por tu tiempo,despedida,despedida:25
+"perfecto, nos vemos luego",despedida,despedida:26
+"ya quedó, gracias",despedida,despedida:27
+"listo, cierro",despedida,despedida:28
+"thanks, that is all",despedida,despedida:29
+"te dejo, saludos",despedida,despedida:30
+fin de la consulta,despedida,despedida:31
+agradezco el apoyo,despedida,despedida:32
+ahí nos vemos,despedida,despedida:33
+dame el proveedor 424591,consultar_proveedor,consultar_proveedor:00
+dame el proveedor 643759,consultar_proveedor,consultar_proveedor:00
+dame el proveedor 874647,consultar_proveedor,consultar_proveedor:00
+información del proveedor 438739,consultar_proveedor,consultar_proveedor:01
+información del proveedor 751074,consultar_proveedor,consultar_proveedor:01
+información del proveedor 683153,consultar_proveedor,consultar_proveedor:01
+ficha del proveedor 908529,consultar_proveedor,consultar_proveedor:02
+ficha del proveedor 764408,consultar_proveedor,consultar_proveedor:02
+ficha del proveedor 622712,consultar_proveedor,consultar_proveedor:02
+datos del supplier 394746,consultar_proveedor,consultar_proveedor:03
+datos del supplier 891280,consultar_proveedor,consultar_proveedor:03
+datos del supplier 488276,consultar_proveedor,consultar_proveedor:03
+¿cómo está el proveedor 765138?,consultar_proveedor,consultar_proveedor:04
+¿cómo está el proveedor 727636?,consultar_proveedor,consultar_proveedor:04
+¿cómo está el proveedor 570368?,consultar_proveedor,consultar_proveedor:04
+muéstrame todo sobre 383850,consultar_proveedor,consultar_proveedor:05
+muéstrame todo sobre 637700,consultar_proveedor,consultar_proveedor:05
+muéstrame todo sobre 297222,consultar_proveedor,consultar_proveedor:05
+quiero ver al proveedor 927046,consultar_proveedor,consultar_proveedor:06
+quiero ver al proveedor 842859,consultar_proveedor,consultar_proveedor:06
+quiero ver al proveedor 987968,consultar_proveedor,consultar_proveedor:06
+perfil de 539374,consultar_proveedor,consultar_proveedor:07
+perfil de 343870,consultar_proveedor,consultar_proveedor:07
+perfil de 205393,consultar_proveedor,consultar_proveedor:07
+dime cómo va 282164,consultar_proveedor,consultar_proveedor:08
+dime cómo va 671166,consultar_proveedor,consultar_proveedor:08
+dime cómo va 424591,consultar_proveedor,consultar_proveedor:08
+busca el supplier 215129,consultar_proveedor,consultar_proveedor:09
+busca el supplier 367188,consultar_proveedor,consultar_proveedor:09
+busca el supplier 350267,consultar_proveedor,consultar_proveedor:09
+necesito la ficha de 281603,consultar_proveedor,consultar_proveedor:10
+necesito la ficha de 582461,consultar_proveedor,consultar_proveedor:10
+necesito la ficha de 530354,consultar_proveedor,consultar_proveedor:10
+estado general de 804361,consultar_proveedor,consultar_proveedor:11
+estado general de 278383,consultar_proveedor,consultar_proveedor:11
+estado general de 807360,consultar_proveedor,consultar_proveedor:11
+abre el expediente de 683153,consultar_proveedor,consultar_proveedor:12
+abre el expediente de 446580,consultar_proveedor,consultar_proveedor:12
+abre el expediente de 615187,consultar_proveedor,consultar_proveedor:12
+¿qué tal anda 513037?,consultar_proveedor,consultar_proveedor:13
+¿qué tal anda 868771?,consultar_proveedor,consultar_proveedor:13
+¿qué tal anda 653228?,consultar_proveedor,consultar_proveedor:13
+resumen del proveedor 514447,consultar_proveedor,consultar_proveedor:14
+resumen del proveedor 494113,consultar_proveedor,consultar_proveedor:14
+resumen del proveedor 503902,consultar_proveedor,consultar_proveedor:14
+supplier 865480 por favor,consultar_proveedor,consultar_proveedor:15
+supplier 178938 por favor,consultar_proveedor,consultar_proveedor:15
+supplier 259047 por favor,consultar_proveedor,consultar_proveedor:15
+consulta el proveedor 519386,consultar_proveedor,consultar_proveedor:16
+consulta el proveedor 540327,consultar_proveedor,consultar_proveedor:16
+consulta el proveedor 996993,consultar_proveedor,consultar_proveedor:16
+todo lo que tengas de 248608,consultar_proveedor,consultar_proveedor:17
+todo lo que tengas de 951422,consultar_proveedor,consultar_proveedor:17
+todo lo que tengas de 570297,consultar_proveedor,consultar_proveedor:17
+ver detalle de 745984,consultar_proveedor,consultar_proveedor:18
+ver detalle de 669625,consultar_proveedor,consultar_proveedor:18
+ver detalle de 774481,consultar_proveedor,consultar_proveedor:18
+cuéntame del proveedor 273737,consultar_proveedor,consultar_proveedor:19
+cuéntame del proveedor 831995,consultar_proveedor,consultar_proveedor:19
+cuéntame del proveedor 126099,consultar_proveedor,consultar_proveedor:19
+necesito conocer al proveedor 189982,consultar_proveedor,consultar_proveedor:20
+necesito conocer al proveedor 672767,consultar_proveedor,consultar_proveedor:20
+necesito conocer al proveedor 938112,consultar_proveedor,consultar_proveedor:20
+qué me puedes decir de 110455,consultar_proveedor,consultar_proveedor:21
+qué me puedes decir de 675606,consultar_proveedor,consultar_proveedor:21
+qué me puedes decir de 717169,consultar_proveedor,consultar_proveedor:21
+ficha técnica del supplier 138897,consultar_proveedor,consultar_proveedor:22
+ficha técnica del supplier 704108,consultar_proveedor,consultar_proveedor:22
+ficha técnica del supplier 763742,consultar_proveedor,consultar_proveedor:22
+dame el panorama del proveedor 131632,consultar_proveedor,consultar_proveedor:23
+dame el panorama del proveedor 864467,consultar_proveedor,consultar_proveedor:23
+dame el panorama del proveedor 738620,consultar_proveedor,consultar_proveedor:23
+"info de 805724, por favor",consultar_proveedor,consultar_proveedor:24
+"info de 774481, por favor",consultar_proveedor,consultar_proveedor:24
+"info de 786278, por favor",consultar_proveedor,consultar_proveedor:24
+muéstrame la tarjeta de 395525,consultar_proveedor,consultar_proveedor:25
+muéstrame la tarjeta de 942525,consultar_proveedor,consultar_proveedor:25
+muéstrame la tarjeta de 997331,consultar_proveedor,consultar_proveedor:25
+quiero saber quién es 321655 y cómo está,consultar_proveedor,consultar_proveedor:26
+quiero saber quién es 258399 y cómo está,consultar_proveedor,consultar_proveedor:26
+quiero saber quién es 208207 y cómo está,consultar_proveedor,consultar_proveedor:26
+reporte individual de 404413,consultar_proveedor,consultar_proveedor:27
+reporte individual de 672767,consultar_proveedor,consultar_proveedor:27
+reporte individual de 177422,consultar_proveedor,consultar_proveedor:27
+supplier profile 761403,consultar_proveedor,consultar_proveedor:28
+supplier profile 215129,consultar_proveedor,consultar_proveedor:28
+supplier profile 928105,consultar_proveedor,consultar_proveedor:28
+cómo se ve el proveedor 359019 hoy,consultar_proveedor,consultar_proveedor:29
+cómo se ve el proveedor 240693 hoy,consultar_proveedor,consultar_proveedor:29
+cómo se ve el proveedor 365823 hoy,consultar_proveedor,consultar_proveedor:29
+revisemos al proveedor 835402,consultar_proveedor,consultar_proveedor:30
+revisemos al proveedor 110455,consultar_proveedor,consultar_proveedor:30
+revisemos al proveedor 907330,consultar_proveedor,consultar_proveedor:30
+expón los datos de 866017,consultar_proveedor,consultar_proveedor:31
+expón los datos de 942525,consultar_proveedor,consultar_proveedor:31
+expón los datos de 573738,consultar_proveedor,consultar_proveedor:31
+detalles generales del proveedor 238099,consultar_proveedor,consultar_proveedor:32
+detalles generales del proveedor 339816,consultar_proveedor,consultar_proveedor:32
+detalles generales del proveedor 660983,consultar_proveedor,consultar_proveedor:32
+enséñame a 928411,consultar_proveedor,consultar_proveedor:33
+enséñame a 919574,consultar_proveedor,consultar_proveedor:33
+enséñame a 531432,consultar_proveedor,consultar_proveedor:33
+¿por qué bajó el entrega de 672767?,consultar_metrico,consultar_metrico:00
+¿por qué bajó el risk flag de 639634?,consultar_metrico,consultar_metrico:00
+¿por qué bajó el delivery de 699116?,consultar_metrico,consultar_metrico:00
+desglose del quality de 807022,consultar_metrico,consultar_metrico:01
+desglose del spend de 430760,consultar_metrico,consultar_metrico:01
+desglose del riesgo financiero de 185586,consultar_metrico,consultar_metrico:01
+¿cómo está el delivery del proveedor 466045?,consultar_metrico,consultar_metrico:02
+¿cómo está el financial del proveedor 314697?,consultar_metrico,consultar_metrico:02
+¿cómo está el entrega del proveedor 951422?,consultar_metrico,consultar_metrico:02
+dame el riesgo financiero de 278383,consultar_metrico,consultar_metrico:03
+dame el desempeño general de 181396,consultar_metrico,consultar_metrico:03
+dame el entrega de 653228,consultar_metrico,consultar_metrico:03
+detalle de delivery para 365823,consultar_metrico,consultar_metrico:04
+detalle de desempeño general para 738914,consultar_metrico,consultar_metrico:04
+detalle de calidad para 850328,consultar_metrico,consultar_metrico:04
+score de quality de 114174,consultar_metrico,consultar_metrico:05
+score de desempeño general de 573738,consultar_metrico,consultar_metrico:05
+score de desempeño general de 323460,consultar_metrico,consultar_metrico:05
+¿qué pasó con el quality de 885422?,consultar_metrico,consultar_metrico:06
+¿qué pasó con el spend de 324818?,consultar_metrico,consultar_metrico:06
+¿qué pasó con el calidad de 965167?,consultar_metrico,consultar_metrico:06
+quiero ver el spend de 552974 paso a paso,consultar_metrico,consultar_metrico:07
+quiero ver el risk flag de 755929 paso a paso,consultar_metrico,consultar_metrico:07
+quiero ver el financial de 113115 paso a paso,consultar_metrico,consultar_metrico:07
+muéstrame el cálculo del delivery de 831995,consultar_metrico,consultar_metrico:08
+muéstrame el cálculo del delivery de 287438,consultar_metrico,consultar_metrico:08
+muéstrame el cálculo del risk flag de 526751,consultar_metrico,consultar_metrico:08
+overall performance de 597734,consultar_metrico,consultar_metrico:09
+spend de 588711,consultar_metrico,consultar_metrico:09
+risk flag de 323460,consultar_metrico,consultar_metrico:09
+¿de dónde sale el quality de 957259?,consultar_metrico,consultar_metrico:10
+¿de dónde sale el overall performance de 165220?,consultar_metrico,consultar_metrico:10
+¿de dónde sale el riesgo financiero de 316745?,consultar_metrico,consultar_metrico:10
+por qué 891280 tiene mal delivery,consultar_metrico,consultar_metrico:11
+por qué 671047 tiene mal spend,consultar_metrico,consultar_metrico:11
+por qué 712655 tiene mal spend,consultar_metrico,consultar_metrico:11
+explica el spend de 770669,consultar_metrico,consultar_metrico:12
+explica el delivery de 835402,consultar_metrico,consultar_metrico:12
+explica el desempeño general de 515492,consultar_metrico,consultar_metrico:12
+qué componentes arrastran el financial de 438723,consultar_metrico,consultar_metrico:13
+qué componentes arrastran el overall performance de 408431,consultar_metrico,consultar_metrico:13
+qué componentes arrastran el financial de 531432,consultar_metrico,consultar_metrico:13
+¿cuál es el riesgo financiero actual de 185586?,consultar_metrico,consultar_metrico:14
+¿cuál es el quality actual de 579450?,consultar_metrico,consultar_metrico:14
+¿cuál es el desempeño general actual de 210466?,consultar_metrico,consultar_metrico:14
+revisa el quality de 500667,consultar_metrico,consultar_metrico:15
+revisa el delivery de 501895,consultar_metrico,consultar_metrico:15
+revisa el riesgo financiero de 424591,consultar_metrico,consultar_metrico:15
+necesito el desempeño general del supplier 320394,consultar_metrico,consultar_metrico:16
+necesito el quality del supplier 228719,consultar_metrico,consultar_metrico:16
+necesito el delivery del supplier 764403,consultar_metrico,consultar_metrico:16
+cómo salió el spend de 311901,consultar_metrico,consultar_metrico:17
+cómo salió el desempeño general de 282164,consultar_metrico,consultar_metrico:17
+cómo salió el risk flag de 513037,consultar_metrico,consultar_metrico:17
+863704: ¿cómo va el delivery?,consultar_metrico,consultar_metrico:18
+321324: ¿cómo va el calidad?,consultar_metrico,consultar_metrico:18
+926597: ¿cómo va el delivery?,consultar_metrico,consultar_metrico:18
+analiza el risk flag del proveedor 756717,consultar_metrico,consultar_metrico:19
+analiza el delivery del proveedor 184068,consultar_metrico,consultar_metrico:19
+analiza el delivery del proveedor 514447,consultar_metrico,consultar_metrico:19
+¿por qué está tan bajo el desempeño general de 239691?,consultar_metrico,consultar_metrico:20
+¿por qué está tan bajo el calidad de 997331?,consultar_metrico,consultar_metrico:20
+¿por qué está tan bajo el spend de 470406?,consultar_metrico,consultar_metrico:20
+necesito entender el entrega del proveedor 570904,consultar_metrico,consultar_metrico:21
+necesito entender el spend del proveedor 343870,consultar_metrico,consultar_metrico:21
+necesito entender el calidad del proveedor 570297,consultar_metrico,consultar_metrico:21
+qué hay detrás del risk flag de 446580,consultar_metrico,consultar_metrico:22
+qué hay detrás del financial de 343870,consultar_metrico,consultar_metrico:22
+qué hay detrás del quality de 264624,consultar_metrico,consultar_metrico:22
+descompón el entrega de 508886,consultar_metrico,consultar_metrico:23
+descompón el spend de 590059,consultar_metrico,consultar_metrico:23
+descompón el desempeño general de 570904,consultar_metrico,consultar_metrico:23
+"el calidad de 764408 se cayó, ¿por qué?",consultar_metrico,consultar_metrico:24
+"el overall performance de 891280 se cayó, ¿por qué?",consultar_metrico,consultar_metrico:24
+"el risk flag de 999194 se cayó, ¿por qué?",consultar_metrico,consultar_metrico:24
+cifras del calidad para 248608,consultar_metrico,consultar_metrico:25
+cifras del overall performance para 254162,consultar_metrico,consultar_metrico:25
+cifras del delivery para 382995,consultar_metrico,consultar_metrico:25
+cómo se armó el financial del supplier 731801,consultar_metrico,consultar_metrico:26
+cómo se armó el overall performance del supplier 281603,consultar_metrico,consultar_metrico:26
+cómo se armó el quality del supplier 563999,consultar_metrico,consultar_metrico:26
+spend 868911 detalle,consultar_metrico,consultar_metrico:27
+calidad 856103 detalle,consultar_metrico,consultar_metrico:27
+spend 590411 detalle,consultar_metrico,consultar_metrico:27
+quiero auditar el delivery de 653228,consultar_metrico,consultar_metrico:28
+quiero auditar el desempeño general de 207760,consultar_metrico,consultar_metrico:28
+quiero auditar el spend de 371734,consultar_metrico,consultar_metrico:28
+explícame el delivery que tiene 424591,consultar_metrico,consultar_metrico:29
+explícame el spend que tiene 573738,consultar_metrico,consultar_metrico:29
+explícame el risk flag que tiene 687328,consultar_metrico,consultar_metrico:29
+valor actual del delivery de 255815,consultar_metrico,consultar_metrico:30
+valor actual del desempeño general de 827514,consultar_metrico,consultar_metrico:30
+valor actual del financial de 885422,consultar_metrico,consultar_metrico:30
+por qué 919574 sale en rojo en risk flag,consultar_metrico,consultar_metrico:31
+por qué 865480 sale en rojo en delivery,consultar_metrico,consultar_metrico:31
+por qué 321324 sale en rojo en quality,consultar_metrico,consultar_metrico:31
+cuánto sacó 813476 en delivery,consultar_metrico,consultar_metrico:32
+cuánto sacó 558382 en quality,consultar_metrico,consultar_metrico:32
+cuánto sacó 942525 en entrega,consultar_metrico,consultar_metrico:32
+revisión del spend de 126099,consultar_metrico,consultar_metrico:33
+revisión del entrega de 225791,consultar_metrico,consultar_metrico:33
+revisión del risk flag de 629432,consultar_metrico,consultar_metrico:33
+¿cómo se calcula el desempeño general?,explicar_metrico,explicar_metrico:00
+¿cómo se calcula el delivery?,explicar_metrico,explicar_metrico:00
+¿qué significa financial?,explicar_metrico,explicar_metrico:01
+¿qué significa calidad?,explicar_metrico,explicar_metrico:01
+¿qué es el riesgo financiero?,explicar_metrico,explicar_metrico:02
+¿qué es el quality?,explicar_metrico,explicar_metrico:02
+¿qué es el spend?,explicar_metrico,explicar_metrico:02
+definición de financial,explicar_metrico,explicar_metrico:03
+definición de riesgo financiero,explicar_metrico,explicar_metrico:03
+¿cómo se obtiene el desempeño general?,explicar_metrico,explicar_metrico:04
+¿cómo se obtiene el spend?,explicar_metrico,explicar_metrico:04
+¿cómo se obtiene el entrega?,explicar_metrico,explicar_metrico:04
+¿qué mide el overall performance?,explicar_metrico,explicar_metrico:05
+¿qué mide el risk flag?,explicar_metrico,explicar_metrico:05
+¿qué mide el desempeño general?,explicar_metrico,explicar_metrico:05
+explícame el entrega,explicar_metrico,explicar_metrico:06
+explícame el delivery,explicar_metrico,explicar_metrico:06
+explícame el risk flag,explicar_metrico,explicar_metrico:06
+¿qué fórmula usa el overall performance?,explicar_metrico,explicar_metrico:07
+¿qué fórmula usa el quality?,explicar_metrico,explicar_metrico:07
+¿qué fórmula usa el delivery?,explicar_metrico,explicar_metrico:07
+¿en qué consiste el delivery?,explicar_metrico,explicar_metrico:08
+¿en qué consiste el risk flag?,explicar_metrico,explicar_metrico:08
+¿en qué consiste el entrega?,explicar_metrico,explicar_metrico:08
+what does risk flag mean,explicar_metrico,explicar_metrico:09
+what does desempeño general mean,explicar_metrico,explicar_metrico:09
+what does overall performance mean,explicar_metrico,explicar_metrico:09
+¿cuál es el rango sano del calidad?,explicar_metrico,explicar_metrico:10
+¿cuál es el rango sano del desempeño general?,explicar_metrico,explicar_metrico:10
+¿cuál es el rango sano del risk flag?,explicar_metrico,explicar_metrico:10
+¿cómo interpreto el overall performance?,explicar_metrico,explicar_metrico:11
+¿cómo interpreto el delivery?,explicar_metrico,explicar_metrico:11
+¿cómo interpreto el riesgo financiero?,explicar_metrico,explicar_metrico:11
+dime qué es calidad en general,explicar_metrico,explicar_metrico:12
+dime qué es spend en general,explicar_metrico,explicar_metrico:12
+dime qué es delivery en general,explicar_metrico,explicar_metrico:12
+¿de qué se compone el riesgo financiero?,explicar_metrico,explicar_metrico:13
+¿de qué se compone el entrega?,explicar_metrico,explicar_metrico:13
+concepto de overall performance,explicar_metrico,explicar_metrico:14
+concepto de calidad,explicar_metrico,explicar_metrico:14
+no entiendo qué es spend,explicar_metrico,explicar_metrico:15
+no entiendo qué es calidad,explicar_metrico,explicar_metrico:15
+no entiendo qué es entrega,explicar_metrico,explicar_metrico:15
+¿qué pesos tiene el delivery?,explicar_metrico,explicar_metrico:16
+¿qué pesos tiene el financial?,explicar_metrico,explicar_metrico:16
+¿qué pesos tiene el spend?,explicar_metrico,explicar_metrico:16
+¿cuándo es bueno el calidad?,explicar_metrico,explicar_metrico:17
+¿cuándo es bueno el quality?,explicar_metrico,explicar_metrico:17
+¿cómo se determina el financial?,explicar_metrico,explicar_metrico:18
+¿cómo se determina el entrega?,explicar_metrico,explicar_metrico:18
+¿cómo se determina el spend?,explicar_metrico,explicar_metrico:18
+aclárame el término desempeño general,explicar_metrico,explicar_metrico:19
+aclárame el término entrega,explicar_metrico,explicar_metrico:19
+aclárame el término calidad,explicar_metrico,explicar_metrico:19
+qué quiere decir quality,explicar_metrico,explicar_metrico:20
+qué quiere decir riesgo financiero,explicar_metrico,explicar_metrico:20
+qué quiere decir entrega,explicar_metrico,explicar_metrico:20
+"no sé qué es overall performance, ¿me lo explicas?",explicar_metrico,explicar_metrico:21
+"no sé qué es financial, ¿me lo explicas?",explicar_metrico,explicar_metrico:21
+"no sé qué es spend, ¿me lo explicas?",explicar_metrico,explicar_metrico:21
+cómo se mide el financial en general,explicar_metrico,explicar_metrico:22
+cómo se mide el riesgo financiero en general,explicar_metrico,explicar_metrico:22
+significado de desempeño general,explicar_metrico,explicar_metrico:23
+significado de entrega,explicar_metrico,explicar_metrico:23
+significado de financial,explicar_metrico,explicar_metrico:23
+describe el riesgo financiero,explicar_metrico,explicar_metrico:24
+describe el desempeño general,explicar_metrico,explicar_metrico:24
+describe el quality,explicar_metrico,explicar_metrico:24
+¿qué elementos entran en el financial?,explicar_metrico,explicar_metrico:25
+¿qué elementos entran en el risk flag?,explicar_metrico,explicar_metrico:25
+¿qué elementos entran en el riesgo financiero?,explicar_metrico,explicar_metrico:25
+dame la definición del desempeño general,explicar_metrico,explicar_metrico:26
+dame la definición del financial,explicar_metrico,explicar_metrico:26
+dame la definición del quality,explicar_metrico,explicar_metrico:26
+para qué sirve el desempeño general,explicar_metrico,explicar_metrico:27
+para qué sirve el calidad,explicar_metrico,explicar_metrico:27
+para qué sirve el risk flag,explicar_metrico,explicar_metrico:27
+metodología del calidad,explicar_metrico,explicar_metrico:28
+metodología del quality,explicar_metrico,explicar_metrico:28
+metodología del entrega,explicar_metrico,explicar_metrico:28
+qué umbral se considera bueno en spend,explicar_metrico,explicar_metrico:29
+qué umbral se considera bueno en delivery,explicar_metrico,explicar_metrico:29
+cómo debo leer el delivery,explicar_metrico,explicar_metrico:30
+cómo debo leer el calidad,explicar_metrico,explicar_metrico:30
+cómo debo leer el spend,explicar_metrico,explicar_metrico:30
+what is the entrega,explicar_metrico,explicar_metrico:31
+what is the delivery,explicar_metrico,explicar_metrico:31
+what is the desempeño general,explicar_metrico,explicar_metrico:31
+explica la fórmula de entrega,explicar_metrico,explicar_metrico:32
+explica la fórmula de delivery,explicar_metrico,explicar_metrico:32
+explica la fórmula de spend,explicar_metrico,explicar_metrico:32
+de qué depende el quality,explicar_metrico,explicar_metrico:33
+de qué depende el delivery,explicar_metrico,explicar_metrico:33
+de qué depende el risk flag,explicar_metrico,explicar_metrico:33
+proveedores en alto riesgo,listar_alto_riesgo,listar_alto_riesgo:00
+top 3 de alto riesgo,listar_alto_riesgo,listar_alto_riesgo:01
+top 20 de alto riesgo,listar_alto_riesgo,listar_alto_riesgo:01
+top 10 de alto riesgo,listar_alto_riesgo,listar_alto_riesgo:01
+¿quiénes están en rojo?,listar_alto_riesgo,listar_alto_riesgo:02
+lista de riesgo alto,listar_alto_riesgo,listar_alto_riesgo:03
+dame los proveedores críticos,listar_alto_riesgo,listar_alto_riesgo:04
+¿cuáles son los peores en riesgo?,listar_alto_riesgo,listar_alto_riesgo:05
+muéstrame el riesgo alto en Packaging,listar_alto_riesgo,listar_alto_riesgo:06
+muéstrame el riesgo alto en Logistics,listar_alto_riesgo,listar_alto_riesgo:06
+muéstrame el riesgo alto en Metals,listar_alto_riesgo,listar_alto_riesgo:06
+los 5 proveedores más riesgosos,listar_alto_riesgo,listar_alto_riesgo:07
+los 20 proveedores más riesgosos,listar_alto_riesgo,listar_alto_riesgo:07
+¿dónde está el riesgo material?,listar_alto_riesgo,listar_alto_riesgo:08
+red flags en Chemicals,listar_alto_riesgo,listar_alto_riesgo:09
+red flags en Services,listar_alto_riesgo,listar_alto_riesgo:09
+red flags en Plastics,listar_alto_riesgo,listar_alto_riesgo:09
+qué proveedores debo vigilar por riesgo,listar_alto_riesgo,listar_alto_riesgo:10
+críticos de Plastics,listar_alto_riesgo,listar_alto_riesgo:11
+críticos de Logistics,listar_alto_riesgo,listar_alto_riesgo:11
+ver los de riesgo alto ordenados por spend,listar_alto_riesgo,listar_alto_riesgo:12
+alertas de riesgo,listar_alto_riesgo,listar_alto_riesgo:13
+enséñame los proveedores marcados en alto,listar_alto_riesgo,listar_alto_riesgo:14
+quiénes tienen flag alto,listar_alto_riesgo,listar_alto_riesgo:15
+high risk suppliers,listar_alto_riesgo,listar_alto_riesgo:16
+prioriza los riesgosos de Chemicals,listar_alto_riesgo,listar_alto_riesgo:17
+prioriza los riesgosos de Electronics,listar_alto_riesgo,listar_alto_riesgo:17
+prioriza los riesgosos de Services,listar_alto_riesgo,listar_alto_riesgo:17
+¿cuáles proveedores están en peligro?,listar_alto_riesgo,listar_alto_riesgo:18
+listado de riesgo crítico,listar_alto_riesgo,listar_alto_riesgo:19
+enséñame los proveedores con mayor riesgo,listar_alto_riesgo,listar_alto_riesgo:20
+muéstrame los 3 más críticos,listar_alto_riesgo,listar_alto_riesgo:21
+muéstrame los 10 más críticos,listar_alto_riesgo,listar_alto_riesgo:21
+muéstrame los 5 más críticos,listar_alto_riesgo,listar_alto_riesgo:21
+¿qué proveedores están en estado crítico?,listar_alto_riesgo,listar_alto_riesgo:22
+dónde se concentra el riesgo en Plastics,listar_alto_riesgo,listar_alto_riesgo:23
+dónde se concentra el riesgo en Logistics,listar_alto_riesgo,listar_alto_riesgo:23
+los de bandera roja,listar_alto_riesgo,listar_alto_riesgo:24
+quiénes tienen riesgo alto y mucho gasto,listar_alto_riesgo,listar_alto_riesgo:25
+lista de proveedores problemáticos,listar_alto_riesgo,listar_alto_riesgo:26
+dame los 10 con riesgo más alto,listar_alto_riesgo,listar_alto_riesgo:27
+dame los 3 con riesgo más alto,listar_alto_riesgo,listar_alto_riesgo:27
+sácame los riesgosos,listar_alto_riesgo,listar_alto_riesgo:28
+necesito el listado de alto riesgo de Tooling,listar_alto_riesgo,listar_alto_riesgo:29
+necesito el listado de alto riesgo de Logistics,listar_alto_riesgo,listar_alto_riesgo:29
+necesito el listado de alto riesgo de Packaging,listar_alto_riesgo,listar_alto_riesgo:29
+a quién tengo que atender primero por riesgo,listar_alto_riesgo,listar_alto_riesgo:30
+suppliers flagged as high risk,listar_alto_riesgo,listar_alto_riesgo:31
+los más preocupantes en Services,listar_alto_riesgo,listar_alto_riesgo:32
+proveedores con flag rojo,listar_alto_riesgo,listar_alto_riesgo:33
+top 10 mejores proveedores,ranking_desempeno,ranking_desempeno:00
+top 3 mejores proveedores,ranking_desempeno,ranking_desempeno:00
+peores proveedores por desempeño,ranking_desempeno,ranking_desempeno:01
+ranking de performance,ranking_desempeno,ranking_desempeno:02
+¿cuáles tienen mejor overall?,ranking_desempeno,ranking_desempeno:03
+los 20 más bajos de desempeño,ranking_desempeno,ranking_desempeno:04
+los 3 más bajos de desempeño,ranking_desempeno,ranking_desempeno:04
+los mejores proveedores,ranking_desempeno,ranking_desempeno:05
+ordena por desempeño general,ranking_desempeno,ranking_desempeno:06
+mejores 5 en Packaging,ranking_desempeno,ranking_desempeno:07
+mejores 20 en Electronics,ranking_desempeno,ranking_desempeno:07
+mejores 3 en Packaging,ranking_desempeno,ranking_desempeno:07
+quién rinde mejor,ranking_desempeno,ranking_desempeno:08
+los más débiles en performance,ranking_desempeno,ranking_desempeno:09
+clasificación de proveedores por overall,ranking_desempeno,ranking_desempeno:10
+top performers,ranking_desempeno,ranking_desempeno:11
+dime los 20 últimos del ranking,ranking_desempeno,ranking_desempeno:12
+dime los 5 últimos del ranking,ranking_desempeno,ranking_desempeno:12
+mejor proveedor de Services,ranking_desempeno,ranking_desempeno:13
+mejor proveedor de Tooling,ranking_desempeno,ranking_desempeno:13
+los que peor desempeño tienen,ranking_desempeno,ranking_desempeno:14
+ranking de Packaging,ranking_desempeno,ranking_desempeno:15
+ranking de Electronics,ranking_desempeno,ranking_desempeno:15
+podio de proveedores,ranking_desempeno,ranking_desempeno:16
+quiénes lideran el desempeño,ranking_desempeno,ranking_desempeno:17
+lista de mejor a peor desempeño,ranking_desempeno,ranking_desempeno:18
+bottom 20 suppliers,ranking_desempeno,ranking_desempeno:19
+bottom 10 suppliers,ranking_desempeno,ranking_desempeno:19
+bottom 3 suppliers,ranking_desempeno,ranking_desempeno:19
+cuáles son los 10 proveedores con mejor puntaje,ranking_desempeno,ranking_desempeno:20
+cuáles son los 5 proveedores con mejor puntaje,ranking_desempeno,ranking_desempeno:20
+los de mayor overall performance,ranking_desempeno,ranking_desempeno:21
+quién tiene el peor desempeño,ranking_desempeno,ranking_desempeno:22
+ordena a los proveedores de Services por performance,ranking_desempeno,ranking_desempeno:23
+ordena a los proveedores de Tooling por performance,ranking_desempeno,ranking_desempeno:23
+ordena a los proveedores de Electronics por performance,ranking_desempeno,ranking_desempeno:23
+tabla de posiciones de proveedores,ranking_desempeno,ranking_desempeno:24
+los 3 de mejor calificación,ranking_desempeno,ranking_desempeno:25
+los 20 de mejor calificación,ranking_desempeno,ranking_desempeno:25
+mejores y peores del overall,ranking_desempeno,ranking_desempeno:26
+muéstrame el top 3 por desempeño,ranking_desempeno,ranking_desempeno:27
+muéstrame el top 5 por desempeño,ranking_desempeno,ranking_desempeno:27
+los de menor puntuación general,ranking_desempeno,ranking_desempeno:28
+cuál proveedor tiene el mejor score global,ranking_desempeno,ranking_desempeno:29
+ranking general de desempeño,ranking_desempeno,ranking_desempeno:30
+peores 20 en Metals,ranking_desempeno,ranking_desempeno:31
+peores 3 en Services,ranking_desempeno,ranking_desempeno:31
+best suppliers,ranking_desempeno,ranking_desempeno:32
+dame los más sobresalientes,ranking_desempeno,ranking_desempeno:33
+¿cuánto spend está en riesgo?,consultar_spend,consultar_spend:00
+spend del proveedor 258399,consultar_spend,consultar_spend:01
+spend del proveedor 813476,consultar_spend,consultar_spend:01
+spend del proveedor 207295,consultar_spend,consultar_spend:01
+gasto total de Chemicals,consultar_spend,consultar_spend:02
+gasto total de Metals,consultar_spend,consultar_spend:02
+gasto total de Logistics,consultar_spend,consultar_spend:02
+¿cuánto dinero está expuesto?,consultar_spend,consultar_spend:03
+spend en riesgo por unidad,consultar_spend,consultar_spend:04
+¿cuánto spend tenemos?,consultar_spend,consultar_spend:05
+monto gastado con 576697,consultar_spend,consultar_spend:06
+monto gastado con 924713,consultar_spend,consultar_spend:06
+monto gastado con 615212,consultar_spend,consultar_spend:06
+exposición económica en Services,consultar_spend,consultar_spend:07
+exposición económica en Tooling,consultar_spend,consultar_spend:07
+exposición económica en Logistics,consultar_spend,consultar_spend:07
+¿cuánto gastamos en Metals?,consultar_spend,consultar_spend:08
+¿cuánto gastamos en Logistics?,consultar_spend,consultar_spend:08
+¿cuánto gastamos en Packaging?,consultar_spend,consultar_spend:08
+dinero en riesgo alto,consultar_spend,consultar_spend:09
+cuánto vale lo que compramos a 942514,consultar_spend,consultar_spend:10
+cuánto vale lo que compramos a 252455,consultar_spend,consultar_spend:10
+cuánto vale lo que compramos a 240693,consultar_spend,consultar_spend:10
+total de spend,consultar_spend,consultar_spend:11
+inversión en proveedores de Electronics,consultar_spend,consultar_spend:12
+inversión en proveedores de Chemicals,consultar_spend,consultar_spend:12
+inversión en proveedores de Tooling,consultar_spend,consultar_spend:12
+importe en riesgo,consultar_spend,consultar_spend:13
+cuánta plata está comprometida,consultar_spend,consultar_spend:14
+spend por unidad de negocio,consultar_spend,consultar_spend:15
+¿qué porcentaje del gasto está en rojo?,consultar_spend,consultar_spend:16
+volumen de compra de 953066,consultar_spend,consultar_spend:17
+volumen de compra de 467904,consultar_spend,consultar_spend:17
+volumen de compra de 451833,consultar_spend,consultar_spend:17
+dime el spend de Logistics,consultar_spend,consultar_spend:18
+dime el spend de Services,consultar_spend,consultar_spend:18
+dime el spend de Electronics,consultar_spend,consultar_spend:18
+how much spend is at risk,consultar_spend,consultar_spend:19
+cuánto se ha gastado con 277275,consultar_spend,consultar_spend:20
+cuánto se ha gastado con 273737,consultar_spend,consultar_spend:20
+cuánto se ha gastado con 823952,consultar_spend,consultar_spend:20
+monto total comprado en Packaging,consultar_spend,consultar_spend:21
+monto total comprado en Tooling,consultar_spend,consultar_spend:21
+monto total comprado en Plastics,consultar_spend,consultar_spend:21
+¿cuántos dólares están en riesgo?,consultar_spend,consultar_spend:22
+gasto expuesto a proveedores riesgosos,consultar_spend,consultar_spend:23
+total de compras,consultar_spend,consultar_spend:24
+cuánto representa el gasto de 441517,consultar_spend,consultar_spend:25
+cuánto representa el gasto de 861703,consultar_spend,consultar_spend:25
+cuánto representa el gasto de 794897,consultar_spend,consultar_spend:25
+dame el importe de spend de Packaging,consultar_spend,consultar_spend:26
+dame el importe de spend de Logistics,consultar_spend,consultar_spend:26
+exposición financiera total,consultar_spend,consultar_spend:27
+cuánto dinero tenemos con 216406,consultar_spend,consultar_spend:28
+cuánto dinero tenemos con 129140,consultar_spend,consultar_spend:28
+cuánto dinero tenemos con 796889,consultar_spend,consultar_spend:28
+spend acumulado por unidad,consultar_spend,consultar_spend:29
+qué monto está en juego en alto riesgo,consultar_spend,consultar_spend:30
+gasto en Tooling,consultar_spend,consultar_spend:31
+gasto en Metals,consultar_spend,consultar_spend:31
+gasto en Logistics,consultar_spend,consultar_spend:31
+total spend at risk,consultar_spend,consultar_spend:32
+cuánto invertimos en 181094,consultar_spend,consultar_spend:33
+cuánto invertimos en 645332,consultar_spend,consultar_spend:33
+cuánto invertimos en 126099,consultar_spend,consultar_spend:33
+resumen de Logistics,resumen_unidad,resumen_unidad:00
+resumen de Electronics,resumen_unidad,resumen_unidad:00
+¿cómo está la unidad Packaging?,resumen_unidad,resumen_unidad:01
+¿cómo está la unidad Services?,resumen_unidad,resumen_unidad:01
+¿cómo está la unidad Chemicals?,resumen_unidad,resumen_unidad:01
+panorama de Packaging,resumen_unidad,resumen_unidad:02
+panorama de Plastics,resumen_unidad,resumen_unidad:02
+panorama de Metals,resumen_unidad,resumen_unidad:02
+dame el estado de Packaging,resumen_unidad,resumen_unidad:03
+dame el estado de Tooling,resumen_unidad,resumen_unidad:03
+dame el estado de Chemicals,resumen_unidad,resumen_unidad:03
+overview de Chemicals,resumen_unidad,resumen_unidad:04
+overview de Metals,resumen_unidad,resumen_unidad:04
+overview de Plastics,resumen_unidad,resumen_unidad:04
+situación de la unidad Tooling,resumen_unidad,resumen_unidad:05
+situación de la unidad Services,resumen_unidad,resumen_unidad:05
+situación de la unidad Logistics,resumen_unidad,resumen_unidad:05
+quiero ver Logistics completa,resumen_unidad,resumen_unidad:06
+quiero ver Services completa,resumen_unidad,resumen_unidad:06
+reporte ejecutivo de Packaging,resumen_unidad,resumen_unidad:07
+reporte ejecutivo de Chemicals,resumen_unidad,resumen_unidad:07
+reporte ejecutivo de Tooling,resumen_unidad,resumen_unidad:07
+cómo va Electronics este mes,resumen_unidad,resumen_unidad:08
+cómo va Metals este mes,resumen_unidad,resumen_unidad:08
+cómo va Logistics este mes,resumen_unidad,resumen_unidad:08
+vista general de Tooling,resumen_unidad,resumen_unidad:09
+vista general de Plastics,resumen_unidad,resumen_unidad:09
+vista general de Electronics,resumen_unidad,resumen_unidad:09
+dashboard de la unidad Logistics,resumen_unidad,resumen_unidad:10
+dashboard de la unidad Packaging,resumen_unidad,resumen_unidad:10
+indicadores de Metals,resumen_unidad,resumen_unidad:11
+resúmeme Logistics,resumen_unidad,resumen_unidad:12
+resúmeme Metals,resumen_unidad,resumen_unidad:12
+resúmeme Services,resumen_unidad,resumen_unidad:12
+estatus de Logistics,resumen_unidad,resumen_unidad:13
+estatus de Tooling,resumen_unidad,resumen_unidad:13
+estatus de Chemicals,resumen_unidad,resumen_unidad:13
+foto actual de Plastics,resumen_unidad,resumen_unidad:14
+foto actual de Packaging,resumen_unidad,resumen_unidad:14
+¿qué tal está Packaging?,resumen_unidad,resumen_unidad:15
+¿qué tal está Services?,resumen_unidad,resumen_unidad:15
+¿qué tal está Chemicals?,resumen_unidad,resumen_unidad:15
+unit summary Chemicals,resumen_unidad,resumen_unidad:16
+unit summary Electronics,resumen_unidad,resumen_unidad:16
+dame un vistazo a Logistics,resumen_unidad,resumen_unidad:17
+dame un vistazo a Tooling,resumen_unidad,resumen_unidad:17
+dame un vistazo a Packaging,resumen_unidad,resumen_unidad:17
+balance de la unidad Metals,resumen_unidad,resumen_unidad:18
+balance de la unidad Electronics,resumen_unidad,resumen_unidad:18
+balance de la unidad Services,resumen_unidad,resumen_unidad:18
+cuéntame cómo anda Metals,resumen_unidad,resumen_unidad:19
+cuéntame cómo anda Tooling,resumen_unidad,resumen_unidad:19
+cuéntame cómo anda Plastics,resumen_unidad,resumen_unidad:19
+cómo van los números de Metals,resumen_unidad,resumen_unidad:20
+cómo van los números de Services,resumen_unidad,resumen_unidad:20
+dame un reporte de la unidad Services,resumen_unidad,resumen_unidad:21
+dame un reporte de la unidad Metals,resumen_unidad,resumen_unidad:21
+dame un reporte de la unidad Electronics,resumen_unidad,resumen_unidad:21
+necesito el estado de Services,resumen_unidad,resumen_unidad:22
+necesito el estado de Electronics,resumen_unidad,resumen_unidad:22
+necesito el estado de Logistics,resumen_unidad,resumen_unidad:22
+resumen ejecutivo para Chemicals,resumen_unidad,resumen_unidad:23
+resumen ejecutivo para Tooling,resumen_unidad,resumen_unidad:23
+resumen ejecutivo para Metals,resumen_unidad,resumen_unidad:23
+qué tal le va a Chemicals,resumen_unidad,resumen_unidad:24
+qué tal le va a Packaging,resumen_unidad,resumen_unidad:24
+indicadores generales de Packaging,resumen_unidad,resumen_unidad:25
+indicadores generales de Electronics,resumen_unidad,resumen_unidad:25
+indicadores generales de Chemicals,resumen_unidad,resumen_unidad:25
+muéstrame el tablero de Plastics,resumen_unidad,resumen_unidad:26
+muéstrame el tablero de Logistics,resumen_unidad,resumen_unidad:26
+muéstrame el tablero de Metals,resumen_unidad,resumen_unidad:26
+panorama general: Chemicals,resumen_unidad,resumen_unidad:27
+panorama general: Metals,resumen_unidad,resumen_unidad:27
+panorama general: Electronics,resumen_unidad,resumen_unidad:27
+situación actual de Plastics,resumen_unidad,resumen_unidad:28
+situación actual de Chemicals,resumen_unidad,resumen_unidad:28
+situación actual de Packaging,resumen_unidad,resumen_unidad:28
+quiero un vistazo rápido de Metals,resumen_unidad,resumen_unidad:29
+quiero un vistazo rápido de Services,resumen_unidad,resumen_unidad:29
+quiero un vistazo rápido de Chemicals,resumen_unidad,resumen_unidad:29
+unidad Plastics: resumen,resumen_unidad,resumen_unidad:30
+unidad Electronics: resumen,resumen_unidad,resumen_unidad:30
+unidad Packaging: resumen,resumen_unidad,resumen_unidad:30
+cómo está la parte de Plastics,resumen_unidad,resumen_unidad:31
+cómo está la parte de Services,resumen_unidad,resumen_unidad:31
+cómo está la parte de Tooling,resumen_unidad,resumen_unidad:31
+estado de los proveedores de Tooling,resumen_unidad,resumen_unidad:32
+estado de los proveedores de Plastics,resumen_unidad,resumen_unidad:32
+estado de los proveedores de Services,resumen_unidad,resumen_unidad:32
+overview Electronics,resumen_unidad,resumen_unidad:33
+overview Logistics,resumen_unidad,resumen_unidad:33
+compara 890141 con 528335,comparar_proveedores,comparar_proveedores:00
+compara 907330 con 753144,comparar_proveedores,comparar_proveedores:00
+compara 359019 con 997331,comparar_proveedores,comparar_proveedores:00
+comparar proveedores 532819 y 671047,comparar_proveedores,comparar_proveedores:01
+comparar proveedores 654549 y 476531,comparar_proveedores,comparar_proveedores:01
+comparar proveedores 488171 y 954228,comparar_proveedores,comparar_proveedores:01
+diferencia entre 956075 y 114174,comparar_proveedores,comparar_proveedores:02
+diferencia entre 400273 y 815603,comparar_proveedores,comparar_proveedores:02
+diferencia entre 717548 y 424591,comparar_proveedores,comparar_proveedores:02
+"¿cuál es mejor, 510574 o 210466?",comparar_proveedores,comparar_proveedores:03
+"¿cuál es mejor, 540327 o 205393?",comparar_proveedores,comparar_proveedores:03
+"¿cuál es mejor, 408431 o 570368?",comparar_proveedores,comparar_proveedores:03
+ponlos lado a lado: 634313 y 804361,comparar_proveedores,comparar_proveedores:04
+ponlos lado a lado: 138115 y 446580,comparar_proveedores,comparar_proveedores:04
+ponlos lado a lado: 821333 y 585854,comparar_proveedores,comparar_proveedores:04
+155019 vs 395525,comparar_proveedores,comparar_proveedores:05
+871814 vs 501895,comparar_proveedores,comparar_proveedores:05
+982024 vs 250947,comparar_proveedores,comparar_proveedores:05
+contrasta 424704 contra 429753,comparar_proveedores,comparar_proveedores:06
+contrasta 663411 contra 579450,comparar_proveedores,comparar_proveedores:06
+contrasta 186109 contra 470629,comparar_proveedores,comparar_proveedores:06
+"quién está mejor, 942514 o 424704",comparar_proveedores,comparar_proveedores:07
+"quién está mejor, 587133 o 837982",comparar_proveedores,comparar_proveedores:07
+"quién está mejor, 787531 o 557517",comparar_proveedores,comparar_proveedores:07
+hazme una comparativa de 763742 y 233132,comparar_proveedores,comparar_proveedores:08
+hazme una comparativa de 529547 y 104823,comparar_proveedores,comparar_proveedores:08
+hazme una comparativa de 938234 y 255815,comparar_proveedores,comparar_proveedores:08
+cómo se comparan 314697 y 652941,comparar_proveedores,comparar_proveedores:09
+cómo se comparan 481423 y 954159,comparar_proveedores,comparar_proveedores:09
+cómo se comparan 907330 y 843449,comparar_proveedores,comparar_proveedores:09
+versus entre 485112 y 441517,comparar_proveedores,comparar_proveedores:10
+versus entre 385336 y 104823,comparar_proveedores,comparar_proveedores:10
+versus entre 233132 y 355517,comparar_proveedores,comparar_proveedores:10
+pon frente a frente a 750326 y 343870,comparar_proveedores,comparar_proveedores:11
+pon frente a frente a 104926 y 774481,comparar_proveedores,comparar_proveedores:11
+pon frente a frente a 311901 y 324818,comparar_proveedores,comparar_proveedores:11
+compare 929461 and 282120,comparar_proveedores,comparar_proveedores:12
+compare 508886 and 223667,comparar_proveedores,comparar_proveedores:12
+compare 895731 and 982024,comparar_proveedores,comparar_proveedores:12
+necesito ver 684309 junto a 962992,comparar_proveedores,comparar_proveedores:13
+necesito ver 404413 junto a 540327,comparar_proveedores,comparar_proveedores:13
+necesito ver 451833 junto a 649888,comparar_proveedores,comparar_proveedores:13
+"cuál de los dos conviene, 233005 o 225221",comparar_proveedores,comparar_proveedores:14
+"cuál de los dos conviene, 738914 o 177422",comparar_proveedores,comparar_proveedores:14
+"cuál de los dos conviene, 209729 o 110455",comparar_proveedores,comparar_proveedores:14
+midamos a 233595 contra 672767,comparar_proveedores,comparar_proveedores:15
+midamos a 964443 contra 805724,comparar_proveedores,comparar_proveedores:15
+midamos a 703758 contra 690642,comparar_proveedores,comparar_proveedores:15
+diferencias de desempeño 360017 645332,comparar_proveedores,comparar_proveedores:16
+diferencias de desempeño 951424 590059,comparar_proveedores,comparar_proveedores:16
+diferencias de desempeño 907330 530089,comparar_proveedores,comparar_proveedores:16
+cotejar 796889 con 928105,comparar_proveedores,comparar_proveedores:17
+cotejar 628435 con 649888,comparar_proveedores,comparar_proveedores:17
+cotejar 585854 con 139753,comparar_proveedores,comparar_proveedores:17
+analiza en paralelo 512693 y 837819,comparar_proveedores,comparar_proveedores:18
+analiza en paralelo 918492 y 177632,comparar_proveedores,comparar_proveedores:18
+analiza en paralelo 320394 y 738914,comparar_proveedores,comparar_proveedores:18
+qué proveedor es más sólido: 654979 o 877099,comparar_proveedores,comparar_proveedores:19
+qué proveedor es más sólido: 631068 o 282164,comparar_proveedores,comparar_proveedores:19
+qué proveedor es más sólido: 953066 o 699116,comparar_proveedores,comparar_proveedores:19
+confronta a 954159 con 476560,comparar_proveedores,comparar_proveedores:20
+confronta a 239691 con 563999,comparar_proveedores,comparar_proveedores:20
+confronta a 728308 con 228719,comparar_proveedores,comparar_proveedores:20
+quiero comparar 891280 contra 753144,comparar_proveedores,comparar_proveedores:21
+quiero comparar 273737 contra 965594,comparar_proveedores,comparar_proveedores:21
+quiero comparar 997331 contra 287438,comparar_proveedores,comparar_proveedores:21
+"cuál rinde más, 155019 o 634313",comparar_proveedores,comparar_proveedores:22
+"cuál rinde más, 512704 o 793227",comparar_proveedores,comparar_proveedores:22
+"cuál rinde más, 225935 o 653228",comparar_proveedores,comparar_proveedores:22
+diferencias clave entre 757481 y 111072,comparar_proveedores,comparar_proveedores:23
+diferencias clave entre 215129 y 671047,comparar_proveedores,comparar_proveedores:23
+diferencias clave entre 874647 y 177632,comparar_proveedores,comparar_proveedores:23
+pon en una tabla a 529547 y 716046,comparar_proveedores,comparar_proveedores:24
+pon en una tabla a 181396 y 615187,comparar_proveedores,comparar_proveedores:24
+pon en una tabla a 430760 y 208207,comparar_proveedores,comparar_proveedores:24
+856103 frente a 702217,comparar_proveedores,comparar_proveedores:25
+634313 frente a 631068,comparar_proveedores,comparar_proveedores:25
+675606 frente a 507963,comparar_proveedores,comparar_proveedores:25
+cuál es más riesgoso entre 908529 y 717486,comparar_proveedores,comparar_proveedores:26
+cuál es más riesgoso entre 220685 y 717548,comparar_proveedores,comparar_proveedores:26
+cuál es más riesgoso entre 895731 y 907330,comparar_proveedores,comparar_proveedores:26
+compárame los proveedores 956075 y 963944,comparar_proveedores,comparar_proveedores:27
+compárame los proveedores 446580 y 971479,comparar_proveedores,comparar_proveedores:27
+compárame los proveedores 754973 y 583792,comparar_proveedores,comparar_proveedores:27
+lado a lado 331743 451833,comparar_proveedores,comparar_proveedores:28
+lado a lado 690642 552974,comparar_proveedores,comparar_proveedores:28
+lado a lado 539374 793227,comparar_proveedores,comparar_proveedores:28
+evalúa a 508886 versus 206630,comparar_proveedores,comparar_proveedores:29
+evalúa a 278383 versus 942514,comparar_proveedores,comparar_proveedores:29
+evalúa a 765138 versus 971376,comparar_proveedores,comparar_proveedores:29
+entre 350267 y 597734 quién conviene,comparar_proveedores,comparar_proveedores:30
+entre 835402 y 587133 quién conviene,comparar_proveedores,comparar_proveedores:30
+entre 498409 y 295865 quién conviene,comparar_proveedores,comparar_proveedores:30
+comparison of 794897 and 408431,comparar_proveedores,comparar_proveedores:31
+comparison of 233595 and 954159,comparar_proveedores,comparar_proveedores:31
+comparison of 965167 and 476747,comparar_proveedores,comparar_proveedores:31
+hazlos competir: 185717 y 339816,comparar_proveedores,comparar_proveedores:32
+hazlos competir: 368804 y 954228,comparar_proveedores,comparar_proveedores:32
+hazlos competir: 702217 y 177632,comparar_proveedores,comparar_proveedores:32
+mide a 964443 contra 360017,comparar_proveedores,comparar_proveedores:33
+mide a 220685 contra 686726,comparar_proveedores,comparar_proveedores:33
+mide a 787531 contra 630742,comparar_proveedores,comparar_proveedores:33
+¿qué hago con el proveedor 111072?,recomendar_accion,recomendar_accion:00
+¿qué hago con el proveedor 359340?,recomendar_accion,recomendar_accion:00
+¿qué hago con el proveedor 145131?,recomendar_accion,recomendar_accion:00
+¿qué acción recomiendas para 139753?,recomendar_accion,recomendar_accion:01
+¿qué acción recomiendas para 861703?,recomendar_accion,recomendar_accion:01
+¿qué acción recomiendas para 258399?,recomendar_accion,recomendar_accion:01
+¿cuál es el siguiente paso con 438723?,recomendar_accion,recomendar_accion:02
+¿cuál es el siguiente paso con 801096?,recomendar_accion,recomendar_accion:02
+¿cuál es el siguiente paso con 774481?,recomendar_accion,recomendar_accion:02
+¿debo escalar a 725318?,recomendar_accion,recomendar_accion:03
+¿debo escalar a 699174?,recomendar_accion,recomendar_accion:03
+¿debo escalar a 202356?,recomendar_accion,recomendar_accion:03
+recomendación para el proveedor 654979,recomendar_accion,recomendar_accion:04
+recomendación para el proveedor 672767,recomendar_accion,recomendar_accion:04
+recomendación para el proveedor 215129,recomendar_accion,recomendar_accion:04
+¿qué me recomiendas hacer con 252455?,recomendar_accion,recomendar_accion:05
+¿qué me recomiendas hacer con 507963?,recomendar_accion,recomendar_accion:05
+¿qué me recomiendas hacer con 184068?,recomendar_accion,recomendar_accion:05
+¿lo audito o lo dejo así? 683153,recomendar_accion,recomendar_accion:06
+¿lo audito o lo dejo así? 819320,recomendar_accion,recomendar_accion:06
+¿lo audito o lo dejo así? 103941,recomendar_accion,recomendar_accion:06
+cómo actúo con 295865,recomendar_accion,recomendar_accion:07
+cómo actúo con 488276,recomendar_accion,recomendar_accion:07
+cómo actúo con 233595,recomendar_accion,recomendar_accion:07
+sugiere una acción para 716046,recomendar_accion,recomendar_accion:08
+sugiere una acción para 690642,recomendar_accion,recomendar_accion:08
+sugiere una acción para 942514,recomendar_accion,recomendar_accion:08
+¿hay que cambiar de proveedor a 355517?,recomendar_accion,recomendar_accion:09
+¿hay que cambiar de proveedor a 669625?,recomendar_accion,recomendar_accion:09
+¿hay que cambiar de proveedor a 424591?,recomendar_accion,recomendar_accion:09
+¿qué sigue con 470629?,recomendar_accion,recomendar_accion:10
+¿qué sigue con 667010?,recomendar_accion,recomendar_accion:10
+¿qué sigue con 639634?,recomendar_accion,recomendar_accion:10
+plan de acción para 570297,recomendar_accion,recomendar_accion:11
+plan de acción para 965594,recomendar_accion,recomendar_accion:11
+plan de acción para 476531,recomendar_accion,recomendar_accion:11
+¿conviene re-sourcing de 827514?,recomendar_accion,recomendar_accion:12
+¿conviene re-sourcing de 382995?,recomendar_accion,recomendar_accion:12
+¿conviene re-sourcing de 581891?,recomendar_accion,recomendar_accion:12
+dime cómo proceder con 515492,recomendar_accion,recomendar_accion:13
+dime cómo proceder con 685112,recomendar_accion,recomendar_accion:13
+dime cómo proceder con 861703,recomendar_accion,recomendar_accion:13
+next step for supplier 507963,recomendar_accion,recomendar_accion:14
+next step for supplier 729798,recomendar_accion,recomendar_accion:14
+next step for supplier 751074,recomendar_accion,recomendar_accion:14
+qué decisión tomo sobre 815603,recomendar_accion,recomendar_accion:15
+qué decisión tomo sobre 350267,recomendar_accion,recomendar_accion:15
+qué decisión tomo sobre 789655,recomendar_accion,recomendar_accion:15
+¿pongo a 929461 en observación?,recomendar_accion,recomendar_accion:16
+¿pongo a 463630 en observación?,recomendar_accion,recomendar_accion:16
+¿pongo a 233595 en observación?,recomendar_accion,recomendar_accion:16
+aconséjame sobre 515492,recomendar_accion,recomendar_accion:17
+aconséjame sobre 843449,recomendar_accion,recomendar_accion:17
+aconséjame sobre 962992,recomendar_accion,recomendar_accion:17
+¿qué medida aplico a 225935?,recomendar_accion,recomendar_accion:18
+¿qué medida aplico a 803164?,recomendar_accion,recomendar_accion:18
+¿qué medida aplico a 570297?,recomendar_accion,recomendar_accion:18
+estrategia recomendada con 258399,recomendar_accion,recomendar_accion:19
+estrategia recomendada con 803164,recomendar_accion,recomendar_accion:19
+estrategia recomendada con 434040,recomendar_accion,recomendar_accion:19
+qué le hago al proveedor 745984,recomendar_accion,recomendar_accion:20
+qué le hago al proveedor 225935,recomendar_accion,recomendar_accion:20
+qué le hago al proveedor 629475,recomendar_accion,recomendar_accion:20
+dame una recomendación sobre 110455,recomendar_accion,recomendar_accion:21
+dame una recomendación sobre 974316,recomendar_accion,recomendar_accion:21
+dame una recomendación sobre 957259,recomendar_accion,recomendar_accion:21
+debería auditar a 265179,recomendar_accion,recomendar_accion:22
+debería auditar a 519386,recomendar_accion,recomendar_accion:22
+debería auditar a 654979,recomendar_accion,recomendar_accion:22
+cuál es la acción sugerida para 228719,recomendar_accion,recomendar_accion:23
+cuál es la acción sugerida para 801096,recomendar_accion,recomendar_accion:23
+cuál es la acción sugerida para 820867,recomendar_accion,recomendar_accion:23
+me conviene escalar con 282120,recomendar_accion,recomendar_accion:24
+me conviene escalar con 355517,recomendar_accion,recomendar_accion:24
+me conviene escalar con 861703,recomendar_accion,recomendar_accion:24
+propón qué hacer con 139753,recomendar_accion,recomendar_accion:25
+propón qué hacer con 295865,recomendar_accion,recomendar_accion:25
+propón qué hacer con 107068,recomendar_accion,recomendar_accion:25
+qué procede con 856103,recomendar_accion,recomendar_accion:26
+qué procede con 321655,recomendar_accion,recomendar_accion:26
+qué procede con 216402,recomendar_accion,recomendar_accion:26
+sugerencia de acción para el supplier 582461,recomendar_accion,recomendar_accion:27
+sugerencia de acción para el supplier 185586,recomendar_accion,recomendar_accion:27
+sugerencia de acción para el supplier 683153,recomendar_accion,recomendar_accion:27
+y ahora qué hago con 763250,recomendar_accion,recomendar_accion:28
+y ahora qué hago con 210466,recomendar_accion,recomendar_accion:28
+y ahora qué hago con 225221,recomendar_accion,recomendar_accion:28
+recomienda un siguiente paso para 512693,recomendar_accion,recomendar_accion:29
+recomienda un siguiente paso para 609194,recomendar_accion,recomendar_accion:29
+recomienda un siguiente paso para 230617,recomendar_accion,recomendar_accion:29
+tomo alguna medida con 241850,recomendar_accion,recomendar_accion:30
+tomo alguna medida con 634313,recomendar_accion,recomendar_accion:30
+tomo alguna medida con 225791,recomendar_accion,recomendar_accion:30
+action plan for 223667,recomendar_accion,recomendar_accion:31
+action plan for 278383,recomendar_accion,recomendar_accion:31
+action plan for 424704,recomendar_accion,recomendar_accion:31
+cómo manejo el caso de 570297,recomendar_accion,recomendar_accion:32
+cómo manejo el caso de 501895,recomendar_accion,recomendar_accion:32
+cómo manejo el caso de 891280,recomendar_accion,recomendar_accion:32
+dime si hay que intervenir a 206630,recomendar_accion,recomendar_accion:33
+dime si hay que intervenir a 209729,recomendar_accion,recomendar_accion:33
+dime si hay que intervenir a 669625,recomendar_accion,recomendar_accion:33
+analiza esta foto de la caja,analizar_imagen,analizar_imagen:00
+revisa la imagen del embarque,analizar_imagen,analizar_imagen:01
+tengo una foto de un paquete recibido,analizar_imagen,analizar_imagen:02
+¿está dañada esta caja?,analizar_imagen,analizar_imagen:03
+clasifica la imagen que subí,analizar_imagen,analizar_imagen:04
+inspecciona la foto del recibo,analizar_imagen,analizar_imagen:05
+checa si el empaque llegó bien,analizar_imagen,analizar_imagen:06
+mira esta imagen de la mercancía,analizar_imagen,analizar_imagen:07
+te mando la foto de la caja del proveedor,analizar_imagen,analizar_imagen:08
+evalúa la fotografía adjunta,analizar_imagen,analizar_imagen:09
+¿la caja de la foto tiene daño?,analizar_imagen,analizar_imagen:10
+verifica el estado del empaque en la imagen,analizar_imagen,analizar_imagen:11
+quiero que veas una foto del almacén,analizar_imagen,analizar_imagen:12
+dictamina la caja de esta imagen,analizar_imagen,analizar_imagen:13
+inspección visual de la caja recibida,analizar_imagen,analizar_imagen:14
+"adjunto imagen del producto, ¿está bien?",analizar_imagen,analizar_imagen:15
+analyze this picture of the box,analizar_imagen,analizar_imagen:16
+revisa si el paquete llegó golpeado,analizar_imagen,analizar_imagen:17
+"esta foto es de la entrega de 230617, ¿qué opinas?",analizar_imagen,analizar_imagen:18
+"esta foto es de la entrega de 503902, ¿qué opinas?",analizar_imagen,analizar_imagen:18
+"esta foto es de la entrega de 801096, ¿qué opinas?",analizar_imagen,analizar_imagen:18
+valida visualmente este embarque,analizar_imagen,analizar_imagen:19
+te comparto una imagen de la caja que llegó,analizar_imagen,analizar_imagen:20
+mira esta foto del paquete,analizar_imagen,analizar_imagen:21
+revisa si esta caja está en buen estado,analizar_imagen,analizar_imagen:22
+clasifica esta fotografía,analizar_imagen,analizar_imagen:23
+¿puedes evaluar la imagen que adjunté?,analizar_imagen,analizar_imagen:24
+inspecciona visualmente este embarque,analizar_imagen,analizar_imagen:25
+"subí la foto del recibo, ¿está dañado?",analizar_imagen,analizar_imagen:26
+analiza la imagen de la mercancía recibida,analizar_imagen,analizar_imagen:27
+dime si el empaque de la foto es aceptable,analizar_imagen,analizar_imagen:28
+diagnostica la foto de esta caja,analizar_imagen,analizar_imagen:29
+check this photo of the package,analizar_imagen,analizar_imagen:30
+evalúa el daño en la caja de la imagen,analizar_imagen,analizar_imagen:31
+"la caja llegó golpeada, revisa la foto",analizar_imagen,analizar_imagen:32
+valida esta imagen del almacén,analizar_imagen,analizar_imagen:33

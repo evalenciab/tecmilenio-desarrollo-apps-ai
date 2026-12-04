@@ -1,0 +1,26 @@
+{
+  "n_test": 112,
+  "umbral_good": 0.82,
+  "accuracy": 0.8660714285714286,
+  "precision_bad": 0.9487179487179487,
+  "recall_bad": 0.8705882352941177,
+  "f1_bad": 0.9079754601226994,
+  "precision_macro": 0.8125942684766214,
+  "recall_macro": 0.8612200435729848,
+  "f1_macro": 0.8310369103892186,
+  "roc_auc": 0.9568627450980391,
+  "matriz_confusion": [
+    [
+      74,
+      11
+    ],
+    [
+      4,
+      23
+    ]
+  ],
+  "acuerdo_con_keras": 0.9553571428571429,
+  "latencia_ms_media": 13.714352999991368,
+  "latencia_ms_p95": 13.906564250009978,
+  "tamano_mb": 23.9
+}
