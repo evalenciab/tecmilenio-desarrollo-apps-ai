@@ -5,7 +5,7 @@ agente híbrido, con interfaz en Streamlit y API REST en Flask. Proyecto final d
 de aplicaciones con inteligencia artificial*. Supply Chain Solutions es una empresa ficticia y
 todos los datos de proveedores son sintéticos.
 
-**App:** _pendiente de publicar_
+**App:** [https://elias-valencia-tecmilenio-desarrollo-apps-ai.streamlit.app/](https://elias-valencia-tecmilenio-desarrollo-apps-ai.streamlit.app/)
 
 ![Arquitectura](documento/figuras/arquitectura-final.png)
 

@@ -1,0 +1,20 @@
+$ curl https://secretary-music-hamilton-decades.trycloudflare.com/health
+{"estado":"ok","modelo_texto":true,"modelo_vision":true,"proveedores":400,"sesiones":0}
+
+HTTP 200
+
+$ curl -X POST https://secretary-music-hamilton-decades.trycloudflare.com/chat -d '{"message":"dame el proveedor 104823"}'
+{"accion":null,"capa":"reactiva","confianza":0.975,"dictamen":null,"intencion":"consultar_proveedor","ms":58.9,"plan":[],"request_id":"0170831ea376","requiere_confirmacion":false,"respuesta":"Proveedor 104823 — ACME Components S.A.\nUnidad: U-1010 Electronics\n\n  Quality               56.8  ▼ bajo el rango saludable (>70)\n  Delivery              81.9  ▼ bajo el rango saludable (>85)\n  Financial             47.1  ▼ bajo el rango saludable (>60)\n  Overall performance   63.2  ▼ bajo el rango saludable (>75)\n\n  Risk flag: Alto        Spend anual: USD 8,450,000\n  Motivo del flag: financial 47.1 por debajo de 50\n  Prioridad: CRÍTICA (riesgo alto con spend de USD 8,450,000, por encima del umbral material de USD 5,000,000)\n\nFuente: suppliers_risk_sample.csv · evaluación 2026-09-30\n\n¿Quieres el desglose de un métrico o la acción recomendada?","session_id":"56566bcaa5b144649269bf9c0e55f841"}
+
+HTTP 200
+
+$ curl -F image=@data/ejemplos/caja_dano.jpg https://secretary-music-hamilton-decades.trycloudflare.com/predict-image
+{"archivo":"caja_dano.jpg","clase":"bad","modelo":"resnet50_cajas_q.tflite","nivel":"dano","p_dano":1.0,"request_id":"dbfb6b5758e4","umbral_good":0.82}
+
+HTTP 200
+
+$ curl -F 'message=proveedor 104823' -F image=@data/ejemplos/caja_dano.jpg https://secretary-music-hamilton-decades.trycloudflare.com/agent
+{"accion":"RETENER_ESCALAR","capa":"deliberativa","confianza":1.0,"dictamen":{"archivo":"caja_dano.jpg","nivel":"dano","p_dano":1.0,"proveedor":104823},"intencion":"analizar_imagen","ms":32.2,"plan":[{"detalle":"ResNet50: probabilidad de daño 100% → dano","nombre":"percibir"},{"detalle":"104823 — ACME Components S.A.","nombre":"identificar proveedor"},{"detalle":"riesgo Alto, prioridad CRÍTICA, quality 56.8","nombre":"consultar riesgo"},{"detalle":"0 caja(s) dañada(s) previas del proveedor","nombre":"revisar memoria"},{"detalle":"RETENER_ESCALAR: hay daño visible y el proveedor ya está en riesgo alto; la matriz riesgo × spend da prioridad CRÍTICA","nombre":"decidir"}],"request_id":"6f741366a69e","requiere_confirmacion":true,"respuesta":"Inspección visual de «caja_dano.jpg»\n  Dictamen del modelo (ResNet50): caja CON ANOMALÍA / DAÑO\n  Probabilidad de daño estimada: 100%  (se alerta desde 18%: umbral conservador fijado en validación)\n\nProveedor asociado: 104823 — ACME Components S.A.\n  Quality actual: 56.8/100 · NC abiertas: 7 · PPM de defectos: 1,840\n\nDecisión del agente: Retener la caja, levantar no conformidad y escalar a compras.\nMotivo: hay daño visible y el proveedor ya está en riesgo alto; la matriz riesgo × spend da prioridad CRÍTICA.\nEscribe «confirmar» para generar el borrador de NC o «cancelar» para descartar.\nEl dictamen es una ayuda: la decisión final es de la persona inspectora.","session_id":"8e3f1af6ed5d4d8ea5548eaf51d12f09"}
+
+HTTP 200
+
