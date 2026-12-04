@@ -8,3 +8,6 @@ data/raw_imagenes/
 modelos/*.keras
 documento/plantilla.docx
 documento/revision.pdf
+# El video se comparte por enlace, no en el repositorio
+*.mov
+*.mp4
